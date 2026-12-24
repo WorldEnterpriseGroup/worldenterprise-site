@@ -1,0 +1,289 @@
+# World Enterprise
+
+> Long-horizon business incubation and consulting. WE steers a dedicated, fully remote team that builds a software-enabled company. WE promises no funding.
+
+## What WE is
+
+World Enterprise is a business incubation and consulting firm, run by World Enterprise Group Incorporated. The work is fully remote and there are no physical offices. A dedicated team, steered by WE, takes a founder from a first idea toward first customers and a company that runs without its founder in its daily work.
+
+## What WE offers
+
+7 service lines, each with a page that says what it covers and what it does not:
+
+- [Brand and Identity](https://worldenterprise.org/services/brand-and-identity/): Positioning, naming support, messaging and a visual identity for your SaaS, written down so everyone who builds for you builds the same brand.
+- [Product and IT Development](https://worldenterprise.org/services/product-and-it-development/): Architecture, design and an agile build for your SaaS, taken to a pilot that early customers can use and a technical reviewer can inspect.
+- [Customer Relations and Market Development](https://worldenterprise.org/services/customer-and-market-development/): Customer discovery, pilot design and a written pipeline discipline, so you learn from real buyers before you scale what you build.
+- [Business Management and Operations](https://worldenterprise.org/services/business-management-and-operations/): An operating rhythm for your company, with goals, metrics, a weekly review and the first finance-systems and policy scaffolding.
+- [Digital Incubation](https://worldenterprise.org/services/digital-incubation/): A digital workspace, a curriculum built on the WE playbooks and coaching, all delivered remotely with no office and no relocation.
+- [Fundability and Investor Readiness](https://worldenterprise.org/services/fundability-and-investor-readiness/): The evidence a serious investor asks for, gathered and organized: records, a data room, a financial model, pitch materials and an update habit.
+- [Professional-Services Coordination](https://worldenterprise.org/services/professional-services-coordination/): WE coordinates your own counsel, accountant and other specialists so their work fits your plan. You engage them directly, and WE does not replace them.
+
+The team is shaped to the company in a readiness review, not chosen from a list of packages.
+
+## What WE does not do
+
+- WE makes no promise of funding.
+- Investor Introductions is a separate, paid add-on with a flat fee. The fee does not depend on whether any investment closes. Introductions are a flat-fee service. WE is not a broker-dealer or investment adviser, takes no fee or stake tied to any investment, and cannot promise a meeting or funding.
+- This site does not describe a cohort calendar or a demo day.
+- WE does not give legal, tax or accounting advice, and does not keep your books or file your taxes.
+
+## Published commercial facts
+
+- WE is a long-horizon business incubation and consulting firm. A founder brings WE on once, as a long-term partner, and WE steers a dedicated team that works only on that company.
+- There is no intake calendar. A company can start in any month, and the work is paced to the real business clock, with an Orbit Review every year.
+- WE is paid in cash, monthly, for the work of the team. WE is paid for work already done, never in advance of it.
+- Every term is in the written agreement, which the founder reviews with their own counsel. The agreement also sets how WE steps down, by notice.
+- No packages and no amounts are published. Ask about current terms through the contact form: https://worldenterprise.org/contact/
+- The paid add-on named in the section above is a separate service.
+
+## Key pages
+
+Links go to the Markdown version of a page where one exists, and to the page itself otherwise.
+
+- [Facts about WE](https://worldenterprise.org/about/facts.md): Plain answers about what WE is and is not, what it offers, how an engagement works, and how to reach WE.
+- [Long-horizon business incubation](https://worldenterprise.org/program/): WE steers a dedicated, fully remote team that builds a company with its founder, in five phases paced to the years a company really takes.
+- [How the program works](https://worldenterprise.org/program/how-it-works/): From first conversation to Day One: a readiness review, written agreements, a first deliverable, then a written status every week. Fully remote.
+- [The team WE steers](https://worldenterprise.org/program/dedicated-teams/): A dedicated, fully remote team works only on your company. WE recruits it, steers it and answers for how it is run, for as long as the work is useful.
+- [Seven service lines](https://worldenterprise.org/services/): Seven service lines from brand to fundability, delivered remotely by a dedicated team that WE steers. See what each covers and what it does not.
+- [How WE works](https://worldenterprise.org/how-we-work/): How a company brings World Enterprise on once, how the work runs in phases paced to the business clock, how WE is paid and how it ends.
+- [Who the program is for](https://worldenterprise.org/program/who-its-for/): The founders and ideas WE builds with: who the program fits, the stages it serves, and the cases where a different kind of help is the better choice.
+- [Start a readiness review](https://worldenterprise.org/apply/): Start a readiness review. Tell WE where the company stands, and WE arranges a conversation and a one-page read of where it sits on the business clock.
+- [FAQ](https://worldenterprise.org/faq.md): Short, plain answers about what a dedicated team is, how the remote model works, what WE does not do, and how to apply.
+- [Glossary](https://worldenterprise.org/glossary.md): Plain definitions of the funding, finance, product, legal and security terms early-stage SaaS founders meet.
+- [Founder playbooks](https://worldenterprise.org/playbooks/): Step-by-step playbooks for building a SaaS company, from validating the problem to investor conversations, each with a decision aid and common mistakes.
+- [Research briefs](https://worldenterprise.org/research/): Four designed reports with methodology, limitations and sources: security, accessibility, staffing models and SaaS metrics, for founders building software.
+- [Insights](https://worldenterprise.org/insights.md): Practical, sourced articles on validating, building, growing and preparing a SaaS company, written by World Enterprise Editorial.
+
+## Insight desks
+
+Each desk lists its own articles.
+
+- [Dream](https://worldenterprise.org/insights/topic/dream.md): Decide what to build, and whether to build it, before any code exists.
+- [Build](https://worldenterprise.org/insights/topic/build.md): Scope, staff and ship a first release without over-building.
+- [Grow](https://worldenterprise.org/insights/topic/grow.md): Win the first customers and keep them.
+- [Fundable](https://worldenterprise.org/insights/topic/fundable.md): Prepare evidence that survives diligence. No promise of funding.
+- [Starting out](https://worldenterprise.org/insights/topic/starting.md): Where you begin depends on who you are: first-time, technical, non-technical, solo, student, second-career, corporate and global founders.
+- [Funding and capital](https://worldenterprise.org/insights/topic/funding.md): Understand the money you can raise or borrow, before you ask for it.
+- [Legal and company basics](https://worldenterprise.org/insights/topic/legal.md): The company, equity, IP and privacy basics to ask your counsel about. Not legal advice.
+- [Team and hiring](https://worldenterprise.org/insights/topic/team.md): Hire, onboard and run a small team, in-house or remote.
+- [AI-native building](https://worldenterprise.org/insights/topic/ai.md): Build and operate a product that depends on a model, with the risks stated.
+- [Go-to-market](https://worldenterprise.org/insights/topic/gtm.md): Position, price and reach your first customers.
+- [Pathways](https://worldenterprise.org/insights/topic/pathways.md): The routes into a company and the routes to capital, side by side.
+- [Business models](https://worldenterprise.org/insights/topic/models.md): How B2B SaaS, vertical SaaS, marketplaces, platforms and developer products work, and what each asks of a first company.
+- [Sectors](https://worldenterprise.org/insights/topic/sectors.md): Considerations for building software in fintech, healthtech, edtech and climate tech. General information, not a claim of experience.
+- [Operations and wellbeing](https://worldenterprise.org/insights/topic/ops.md): Run the company and look after the founder, in general terms and without advice.
+
+## Page families
+
+### Founder segments
+
+- [First-time founders](https://worldenterprise.org/founders/first-time-founders.md)
+- [Technical founders](https://worldenterprise.org/founders/technical-founders.md)
+- [Non-technical founders](https://worldenterprise.org/founders/non-technical-founders.md)
+- [Solo founders](https://worldenterprise.org/founders/solo-founders.md)
+- [Corporate innovators](https://worldenterprise.org/founders/corporate-innovators.md)
+- [Student founders](https://worldenterprise.org/founders/student-founders.md)
+- [Second-career founders](https://worldenterprise.org/founders/second-career-founders.md)
+- [Global and remote founders](https://worldenterprise.org/founders/global-remote-founders.md)
+
+### Industries
+
+- [Industries: overview](https://worldenterprise.org/industries/)
+- [Fintech](https://worldenterprise.org/industries/fintech/)
+- [Healthtech](https://worldenterprise.org/industries/healthtech/)
+- [Edtech](https://worldenterprise.org/industries/edtech/)
+- [Climate tech](https://worldenterprise.org/industries/climate-tech/)
+- [Legaltech](https://worldenterprise.org/industries/legaltech/)
+- [Logistics](https://worldenterprise.org/industries/logistics/)
+- [Proptech](https://worldenterprise.org/industries/proptech/)
+
+### Comparisons
+
+- [Comparisons: overview](https://worldenterprise.org/compare.md)
+- [Incubators and other startup programs](https://worldenterprise.org/compare/incubator-vs-other-programs.md)
+- [Incubators and venture studios](https://worldenterprise.org/compare/incubator-vs-venture-studio.md)
+- [A dedicated team or an agency](https://worldenterprise.org/compare/dedicated-team-vs-agency.md)
+- [A dedicated team or freelancers](https://worldenterprise.org/compare/dedicated-team-vs-freelancers.md)
+- [Build or buy](https://worldenterprise.org/compare/build-vs-buy.md)
+- [Onshore or offshore teams](https://worldenterprise.org/compare/onshore-vs-offshore-teams.md)
+- [Bootstrapping or outside funding](https://worldenterprise.org/compare/bootstrapping-vs-outside-funding.md)
+
+### Journey
+
+- [Journey: overview](https://worldenterprise.org/journey.md)
+- [After you apply](https://worldenterprise.org/journey/after-you-apply.md)
+- [The first months](https://worldenterprise.org/journey/first-months.md)
+- [Onboarding checklist](https://worldenterprise.org/journey/onboarding-checklist.md)
+
+### Briefs
+
+- [Briefs: overview](https://worldenterprise.org/briefs/)
+- [Funding paths](https://worldenterprise.org/briefs/funding-paths.md)
+- [Company setup](https://worldenterprise.org/briefs/company-setup.md)
+- [AI-native build](https://worldenterprise.org/briefs/ai-native-build.md)
+- [The first 100 customers](https://worldenterprise.org/briefs/first-100-customers.md)
+- [Pre-seed evidence pack](https://worldenterprise.org/briefs/pre-seed-evidence-pack.md)
+- [First hires](https://worldenterprise.org/briefs/first-hires.md)
+- [Early-stage diligence](https://worldenterprise.org/briefs/early-stage-diligence.md)
+- [AI company diligence](https://worldenterprise.org/briefs/ai-company-diligence.md)
+- [Partnering with founders](https://worldenterprise.org/briefs/partnering-with-founders.md)
+- [Corporate spinouts](https://worldenterprise.org/briefs/corporate-spinouts.md)
+- [The real timeline](https://worldenterprise.org/briefs/real-timeline.md)
+
+## How WE decides
+
+- [How WE decides](https://worldenterprise.org/program/how-we-decide/): How WE reads an application to World Enterprise: who fits, who probably does not, what you can send and what WE does not decide.
+
+## Contact
+
+- Apply: https://worldenterprise.org/apply/
+- Contact form: https://worldenterprise.org/contact/
+- WE publishes no email address yet, so the forms are the way to reach the team.
+
+## Optional
+
+- [WE build worlds](https://worldenterprise.org/about/): World Enterprise Group Incorporated is a business incubation and consulting firm: long-horizon incubation, paced to the years a company takes.
+- [Manifesto](https://worldenterprise.org/about/manifesto.md): Nine plain commitments that govern how World Enterprise works with founders, writes its content and handles what it knows.
+- [Editorial policy](https://worldenterprise.org/about/editorial-policy.md): How World Enterprise Editorial chooses, sources, checks, dates and corrects what it publishes, including how AI tools are used and how to report an error.
+- [The WE frameworks](https://worldenterprise.org/about/frameworks/): The frameworks WE uses to plan and steer the work, drawn as one galaxy: UBF at the core, with SuperNova, O.R.B.I.T.A.L., S.T.A.R. and A.N.D.R.O.I.D.
+- [Press](https://worldenterprise.org/press/): Facts, a short boilerplate and logo downloads for anyone writing about World Enterprise, and how to reach WE for a question or a correction.
+- [Privacy notice](https://worldenterprise.org/legal/privacy.md): What World Enterprise collects through its six forms, how records and emailed briefs work, and what the site does not do: no cookies, no analytics.
+- [Accessibility statement](https://worldenterprise.org/legal/accessibility.md): World Enterprise aims for WCAG 2.2 level AA. This statement describes how the site is built and tested, its known gaps, and how to report a barrier.
+- [Fake-door and concierge tests](https://worldenterprise.org/insights/fake-door-and-concierge-tests.md): Two ways to learn whether people will act before you build: a page for a feature that does not exist, and a service you deliver by hand. With an honesty note.
+- [Kill criteria: deciding in advance when to stop](https://worldenterprise.org/insights/kill-criteria-deciding-in-advance-when-to-stop.md): How to write down, before you start, the evidence that would make you stop, change direction or continue, and why that decision belongs to your calmer self.
+- [Mapping the alternatives a customer already uses](https://worldenterprise.org/insights/mapping-the-alternatives-a-customer-already-uses.md): A method for listing everything a customer does today instead of buying your product, from spreadsheets to doing nothing, and reading the gaps honestly.
+- [Bottom-up market sizing for a first SaaS](https://worldenterprise.org/insights/bottom-up-market-sizing-for-a-first-saas.md): Size a market from countable customers and a defensible price, using public business counts and explicit assumptions instead of a borrowed top-down figure.
+- [Customer discovery interviews without false positives](https://worldenterprise.org/insights/customer-discovery-interviews-without-false-positives.md): Run customer interviews that surface real behavior and commitment instead of polite encouragement, with a question set and a way to log what you hear.
+- [Is your SaaS idea a business or a feature?](https://worldenterprise.org/insights/is-your-saas-idea-a-business-or-a-feature.md): Six tests to run before you build, to find out whether your idea can stand alone as a company or only works as a capability inside someone else's product.
+- [Write the problem brief before the code](https://worldenterprise.org/insights/write-the-problem-brief-before-the-code.md): A one-page problem brief makes a team agree on who has the problem, what it costs and what done looks like before design or engineering begins.
+- [A boring first technology stack](https://worldenterprise.org/insights/a-boring-first-technology-stack.md): How to choose a first technology stack for a SaaS product by asking about people, documentation and reversibility, with three technologies named as examples.
+- [Estimating a first release: ranges and what they hide](https://worldenterprise.org/insights/estimating-a-first-release-ranges-and-what-they-hide.md): Why one number misleads, how a three-point range works with an invented example, and what even a good range hides from you and from the people you tell.
+- [Observability for a small team: logs, metrics and alerts you will actually read](https://worldenterprise.org/insights/observability-for-a-small-team-logs-metrics-and-alerts-you-will-actually-read.md): A starting set of logs, metrics and alerts for a two- or three-person SaaS team, built on four signals and one rule: every alert must be one you can act on.
+- [Product management for a first SaaS: roles, backlog and decisions](https://worldenterprise.org/insights/product-management-for-a-first-saas-roles-backlog-and-decisions.md): What product management is in a company of one to three people: three jobs, two ways to keep a backlog, and a decision log that outlasts memory.
+- [Shipping safely with feature flags and rollback](https://worldenterprise.org/insights/shipping-safely-with-feature-flags-and-rollback.md): How feature flags separate deploying code from releasing a feature, what rollback can and cannot undo, and why every flag needs a removal date.
+- [Writing a product requirements document people read](https://worldenterprise.org/insights/writing-a-product-requirements-document-people-read.md): A short structure for a product requirements document that engineers and teammates actually open, with an invented, labelled example you can adapt.
+- [An operating rhythm for a remote offshore team](https://worldenterprise.org/insights/an-operating-rhythm-for-a-remote-offshore-team.md): A weekly and daily rhythm for working with a team in another time zone: written handoffs, a short overlap, a visible plan and four-hour focus blocks.
+- [Architecture decisions to defer in the first six months](https://worldenterprise.org/insights/architecture-decisions-to-defer-in-the-first-six-months.md): Which technical decisions a young SaaS team can safely postpone, which must be made early because they are costly to reverse, and how to record both.
+- [Build versus buy for auth, billing and email](https://worldenterprise.org/insights/build-versus-buy-for-auth-billing-and-email.md): How to decide whether to build or buy sign-in, billing and email in a first SaaS product, with criteria, the standards that apply and the traps to check.
+- [Cutting an MVP with the cut-line test](https://worldenterprise.org/insights/cutting-an-mvp-the-cut-line-test.md): A simple test for deciding which features belong in a first release, by drawing a line and asking what the customer cannot complete the core job without.
+- [What a dedicated team is, and is not](https://worldenterprise.org/insights/what-a-dedicated-team-seat-is-and-is-not.md): What a dedicated team is: who steers the work, how it differs from freelancers and agencies, and what the arrangement does not cover.
+- [Feedback loops that reach the product](https://worldenterprise.org/insights/feedback-loops-that-reach-the-product.md): How a small SaaS team can collect customer feedback, sort it and turn it into product decisions, with a weekly routine that needs no research staff.
+- [Retention basics for a first SaaS](https://worldenterprise.org/insights/retention-basics-for-a-first-saas.md): What retention measures in a subscription business, how to calculate customer and revenue retention with a handful of accounts, and what to do with the result.
+- [Onboarding is acquisition: time to first value](https://worldenterprise.org/insights/onboarding-is-acquisition-time-to-first-value.md): Why the first session decides whether a signup becomes a customer, how to define the first value moment, and how to remove steps between signup and that moment.
+- [Pricing page fundamentals for a first SaaS](https://worldenterprise.org/insights/pricing-page-fundamentals-for-a-first-saas.md): How to build a clear pricing page for a first SaaS product - choosing a pricing model, stating what is included, and making the page readable and accessible.
+- [Support at five customers, not fifty](https://worldenterprise.org/insights/support-at-five-customers-not-fifty.md): How to run customer support with a handful of customers: one inbox, a written log, and a weekly review that turns each question into a product decision.
+- [Your first ten customers: a founder-led sequence](https://worldenterprise.org/insights/your-first-ten-customers-a-founder-led-sequence.md): A five-step sequence for winning the first ten paying customers by hand, with the founder selling and a log that turns each conversation into learning.
+- [Answering a security and privacy questionnaire](https://worldenterprise.org/insights/answering-a-security-and-privacy-questionnaire.md): What the CAIQ, CCM, OWASP ASVS and NIST frameworks are, how a questionnaire answer relates to evidence, and the questions to bring to counsel.
+- [Customer evidence and reference calls](https://worldenterprise.org/insights/customer-evidence-and-reference-calls.md): What records show a customer relationship, what a reference call is, and what the FTC endorsement guides and review rule say when a customer's words go public.
+- [Ordering a pre-seed evidence pack](https://worldenterprise.org/insights/ordering-a-pre-seed-evidence-pack.md): How to arrange the records behind a founder's claims into one indexed set, in data room folder order, and what to ask counsel.
+- [Choosing the right first investors for a SaaS company](https://worldenterprise.org/insights/choosing-the-right-first-investors-for-a-saas-company/): How a founder can judge investor fit for a first SaaS company - the criteria worth writing down, questions to ask, and what to check before accepting money.
+- [Evidence over narrative: what diligence actually tests](https://worldenterprise.org/insights/evidence-over-narrative-what-diligence-actually-tests.md): What due diligence checks in an early-stage software company, how it separates claims from evidence, and how to prepare records that stand up to questions.
+- [IP, contracts and access diligence for small engineering teams](https://worldenterprise.org/insights/ip-contracts-and-access-diligence-for-small-engineering-teams.md): The ownership, contract and access records a small software team should keep in order, and why they matter to a reviewer. General education, not legal advice.
+- [Questions to ask your counsel before you sign](https://worldenterprise.org/insights/questions-to-ask-your-counsel-before-you-sign.md): A founder's list of questions to bring to your own lawyer before signing an investment, contractor or customer agreement. General education, not legal advice.
+- [The founder time budget of a raise](https://worldenterprise.org/insights/the-founder-time-budget-of-a-raise.md): How to plan the founder time that raising outside money consumes, what to protect, what to delegate and how to set a stopping rule before you start.
+- [Encore founders: starting a company after fifty](https://worldenterprise.org/insights/encore-founders-starting-a-company-after-fifty.md): What Census Bureau research says about founder age, prior industry experience and prior business ownership, and what a founder past fifty can plan around.
+- [Founder age and growth: what the Census study of 2.7 million founders found](https://worldenterprise.org/insights/founder-age-and-growth-what-the-census-study-of-2-7-million-founders-found.md): Mean founder age rises with how fast firms grow. What a Census Bureau study of 2.7 million founders measured, and what it cannot say about one founder.
+- [From first filing to first payroll: what the timing data says](https://worldenterprise.org/insights/from-first-filing-to-first-payroll-what-the-timing-data-says.md): How many business filings become employers, and what a panel of 2004 startups earned by year eight. The public data on timing, and where it runs out.
+- [Women and immigrant founders: what the Census and research data show](https://worldenterprise.org/insights/women-and-immigrant-founders-what-the-census-and-research-data-show.md): Census Bureau counts of women-owned and minority-owned firms, and peer-reviewed research on immigrant entrepreneurship, with the limits of each source.
+- [A non-technical founder building SaaS: what to own and what to delegate](https://worldenterprise.org/insights/a-non-technical-founder-building-saas-what-to-own-and-what-to-delegate.md): If you cannot write the code yourself, the decisions, accounts and records to keep in your own hands, and the work you can hand to a technical team.
+- [A technical founder's blind spots: selling, pricing and saying no](https://worldenterprise.org/insights/a-technical-founders-blind-spots-selling-pricing-and-saying-no.md): Three kinds of work a builder can overlook when starting a SaaS company: selling before building, setting a price on purpose, and keeping an explicit no list.
+- [Choosing a co-founder, or deciding not to](https://worldenterprise.org/insights/choosing-a-co-founder-or-deciding-not-to.md): A co-founder is one way to cover missing skills, and the only one that makes someone an owner. How to list the work, test the fit and write things down.
+- [Founders inside a company: intellectual property and employment agreements](https://worldenterprise.org/insights/founders-inside-a-company-intellectual-property-and-employment-agreements.md): If you start a company while employed, who owns what you build? Federal copyright and patent rules and one state statute, with questions for counsel.
+- [Founding from outside the United States: what changes for a remote founder](https://worldenterprise.org/insights/founding-from-outside-the-united-states-what-changes-for-a-remote-founder.md): Where you live, where the company is formed and where customers are can be three different places. Delaware, UK and EU VAT examples, with questions for counsel.
+- [Part-time to full-time: deciding when to commit](https://worldenterprise.org/insights/part-time-to-full-time-deciding-when-to-commit.md): Moving from a side project to a full commitment is a staged decision. How to write the criteria in advance, and what to leave to your own professionals.
+- [Second-career founders: turning domain knowledge into a SaaS idea](https://worldenterprise.org/insights/second-career-founders-turning-domain-knowledge-into-a-saas-idea.md): Years in an industry give you a problem others cannot see. How to separate what you know from what you assume, and turn it into a testable SaaS idea.
+- [Solo founders: where a second pair of eyes comes from](https://worldenterprise.org/insights/solo-founders-where-a-second-pair-of-eyes-comes-from.md): A solo founder makes every decision alone. Four sources of outside review, and a short session format borrowed from public-service assessments.
+- [Student founders: the questions to settle before you start](https://worldenterprise.org/insights/student-founders-the-questions-to-settle-before-you-start.md): Before you build a company while enrolled, find out what your school's policy says about ownership. Two real policies compared, and the questions to ask.
+- [What a first-time founder should settle first](https://worldenterprise.org/insights/what-a-first-time-founder-should-settle-first.md): A checklist of decisions a first-time SaaS founder can settle early: the problem, the owners, the legal form, who owns the code, and who reviews your work.
+- [Bootstrapping versus raising over a ten-year horizon](https://worldenterprise.org/insights/bootstrapping-versus-raising-over-a-ten-year-horizon.md): Most new firms start with little outside money. What Kauffman Firm Survey and federal survival data say about funding choices when the horizon is ten years.
+- [SBIR and STTR as patient capital for research-based companies](https://worldenterprise.org/insights/sbir-and-sttr-as-patient-capital-for-research-based-companies.md): How federal SBIR and STTR awards fund research over years without taking shares, what the 2026 reauthorization changed, and what to ask first.
+- [The time between funding rounds: what Carta data reports](https://worldenterprise.org/insights/the-time-between-funding-rounds-what-carta-data-reports.md): Carta reports that the median wait between rounds has stretched past 600 days. The figures, who they cover, and how to turn them into a runway question.
+- [Angels, micro-funds and funds: what the rules say and what to ask](https://worldenterprise.org/insights/angels-micro-funds-and-funds-what-the-rules-say-and-what-to-ask.md): Founders talk about angels, micro-funds and funds as different investors. This article sets out what US securities rules say about each and what to ask.
+- [Cap table basics for founders](https://worldenterprise.org/insights/cap-table-basics-for-founders/): What a capitalization table records, how options, the option pool and unconverted SAFEs appear in it, and what to ask your counsel before you sign.
+- [Crowdfunding and Regulation CF for a software company](https://worldenterprise.org/insights/crowdfunding-and-regulation-cf-for-a-software-company.md): What Regulation Crowdfunding requires of a company that sells shares online: who is eligible, the limits, the filings, and what to ask your counsel first.
+- [Funding a first SaaS from customer revenue](https://worldenterprise.org/insights/funding-a-first-saas-from-customer-revenue.md): How customer payments can fund a first SaaS, what billing choices do to the timing of cash, what you owe for prepaid service, and the arithmetic to track it.
+- [Funding a software startup: the routes and what each asks of you](https://worldenterprise.org/insights/funding-a-software-startup-the-routes.md): A plain-language map of the routes to money for a software startup, from customer revenue to grants, loans, investment and crowdfunding, and what each asks.
+- [Grants and SBIR programs for software companies](https://worldenterprise.org/insights/grants-and-sbir-programs-for-software-companies.md): What the US SBIR and STTR programs are, who can apply, how the phases work, and what a software company should check before it writes a proposal.
+- [Reading a term sheet, line by line](https://worldenterprise.org/insights/reading-a-term-sheet-line-by-line/): A walk through the sections of a published model term sheet for a priced round, what each part is for, and the questions to ask your own counsel about it.
+- [Revenue-based financing and venture debt: when they apply](https://worldenterprise.org/insights/revenue-based-financing-and-venture-debt-when-they-apply.md): What public sources say about sales-based financing, loans and debt beside equity, and what to ask a provider before you agree to repay money from revenue.
+- [Runway and burn: the arithmetic](https://worldenterprise.org/insights/runway-and-burn-the-arithmetic.md): How to work out burn and runway with one worked example, what the arithmetic hides, and how to read the result before a decision about spending or raising.
+- [SAFE or convertible note: how the two instruments differ](https://worldenterprise.org/insights/safe-or-convertible-note-how-the-two-instruments-differ/): How a SAFE and a convertible note differ, from debt and interest to what happens on a sale, with the questions to bring to your own counsel.
+- [Choosing an entity: LLC or C corporation](https://worldenterprise.org/insights/choosing-an-entity-llc-or-c-corporation.md): What an LLC and a C corporation are, how each is created and taxed in the United States, and the questions to bring to counsel and a tax professional.
+- [Founder equity splits and vesting](https://worldenterprise.org/insights/founder-equity-splits-and-vesting.md): How founder shares are issued, what vesting is and how a repurchase condition works, with questions for counsel. It gives no recommended split.
+- [Founder IP assignment and confidentiality agreements](https://worldenterprise.org/insights/founder-ip-assignment-and-confidentiality-agreements.md): Who owns code and inventions made by founders, and what the copyright, patent and trade secret statutes say about assignment and confidentiality.
+- [Open-source licenses inside a commercial product](https://worldenterprise.org/insights/open-source-licenses-inside-a-commercial-product.md): What the MIT, Apache 2.0, GPL and AGPL license texts say about copying, shipping and offering software, and the questions to bring to counsel.
+- [Privacy law basics for a small product](https://worldenterprise.org/insights/privacy-law-basics-for-a-small-product.md): What the GDPR, the CCPA, the COPPA Rule and the FTC Act say about personal data, from the primary sources, with questions to bring to counsel.
+- [Terms of service and privacy policy: what each document is for](https://worldenterprise.org/insights/terms-of-service-and-privacy-policy-what-each-document-is-for.md): A terms of service is a contract and a privacy policy is a notice. What the primary sources say about each, and the questions to bring to counsel.
+- [The 83(b) election and its deadline](https://worldenterprise.org/insights/the-83b-election-and-its-deadline.md): What the 83(b) election is, what the statute and the IRS say about its 30-day deadline and how it is filed, and the questions to bring to a tax professional.
+- [Trademark name clearance before you commit](https://worldenterprise.org/insights/trademark-name-clearance-before-you-commit.md): What the USPTO and the federal trademark statute say about similar marks, clearance searches and likelihood of confusion, with questions for an attorney.
+- [Contractors and employees: the classification tests](https://worldenterprise.org/insights/contractors-and-employees-the-classification-tests.md): How US tax and wage agencies, California and the UK decide whether a worker is an employee or a contractor, and what to bring to your own counsel.
+- [Hiring across borders: employees, contractors and employers of record](https://worldenterprise.org/insights/hiring-across-borders-employees-contractors-and-employers-of-record.md): The three ways a company can engage someone in another country, what each changes, and the questions to bring to an adviser licensed where the person works.
+- [Offer letters: what they should state](https://worldenterprise.org/insights/offer-letters-what-they-should-state.md): What an offer letter is, the terms it usually states and what at-will means in the United States, plus questions to put to your own counsel before you send.
+- [Onboarding a new team member: what to prepare before day one](https://worldenterprise.org/insights/onboarding-a-new-team-member-what-to-prepare-before-day-one.md): A founder's preparation list for a new hire: access, equipment, paperwork, first tasks and people, with examples of the legal paperwork in the US and the UK.
+- [Stock options for early employees: what an option is and what to ask](https://worldenterprise.org/insights/stock-options-for-early-employees-what-an-option-is-and-what-to-ask/): What a stock option is, how US tax sources describe the two main types, and the questions an early employee or a founder can bring to counsel before a grant.
+- [Structured interviews for a small team](https://worldenterprise.org/insights/structured-interviews-for-a-small-team.md): What a structured interview is, as a US federal personnel agency describes it, and how a small team can build one: shared questions, anchors and scoring.
+- [Writing a job description people can answer](https://worldenterprise.org/insights/writing-a-job-description-people-can-answer.md): How to write a job description that a candidate can answer: outcomes before tasks, plain words, essential duties and advertising wording to check.
+- [Writing down how a remote team works: a team handbook](https://worldenterprise.org/insights/writing-down-how-a-remote-team-works-a-team-handbook.md): What to put in a short handbook for a remote team: hours, channels, decisions, devices and time off, with public guidance on security and flexible working.
+- [Your first hire: what to settle before you write the job](https://worldenterprise.org/insights/your-first-hire-what-to-settle-before-you-write-the-job.md): A decision framework for a founder's first hire: the work, the working arrangement, the money, the equity question and how you will judge the result.
+- [AI features and customer data: what to decide first](https://worldenterprise.org/insights/ai-features-and-customer-data-what-to-decide-first.md): The decisions to make before customer data reaches a language model: what goes in, which account tier, how long it is kept, and what customers are told.
+- [AI regulation for a small SaaS company: what to ask counsel about the EU AI Act and the Texas AI statute](https://worldenterprise.org/insights/ai-regulation-for-a-small-saas-company-what-to-ask-counsel.md): Questions a small SaaS company can bring to counsel about the EU AI Act and the Texas AI statute, with dated facts from each primary source.
+- [Choosing a model provider: the questions that matter](https://worldenterprise.org/insights/choosing-a-model-provider-the-questions-that-matter.md): Questions to put to any language model provider before you build on it, drawn from vendor documentation on data use, retirement notice, limits and terms.
+- [Evaluating an LLM feature before you ship it](https://worldenterprise.org/insights/evaluating-an-llm-feature-before-you-ship-it.md): A method for testing a language model feature before launch: written success criteria, a test set with edge cases, grading choices and re-runs after changes.
+- [Human review in an AI feature: where to keep a person in the loop](https://worldenterprise.org/insights/human-review-in-an-ai-feature-where-to-keep-a-person-in-the-loop.md): Where a person should review an AI feature's output, how review fails when it becomes a rubber stamp, and what standards and laws say about oversight.
+- [Metering and budgeting model usage](https://worldenterprise.org/insights/metering-and-budgeting-model-usage.md): How to measure language model usage per feature and per customer, set limits before a bill surprises you, and handle the errors that limits produce.
+- [Prompt injection and the OWASP Top 10 for LLM applications](https://worldenterprise.org/insights/prompt-injection-and-the-owasp-top-10-for-llm-applications.md): What prompt injection is, how the OWASP Top 10 for LLM applications describes it, and the design questions the list raises for a small SaaS team.
+- [Retrieval-augmented generation: what it is and where it breaks](https://worldenterprise.org/insights/retrieval-augmented-generation-what-it-is-and-where-it-breaks.md): What retrieval-augmented generation is, where it commonly fails in a product, and how to test retrieval and answers separately before launch.
+- [The NIST AI Risk Management Framework for a small team](https://worldenterprise.org/insights/the-nist-ai-risk-management-framework-for-a-small-team.md): What the NIST AI Risk Management Framework contains, how its four functions read at the scale of a small team, and what the framework does not say.
+- [A one-page positioning statement](https://worldenterprise.org/insights/a-one-page-positioning-statement.md): A five-part method for writing down who your product is for, what it replaces and why it differs, with an invented example and a three-buyer test.
+- [Choosing your first channels](https://worldenterprise.org/insights/choosing-your-first-channels.md): Pick one or two places to look for first customers: start from the buyer, score what each channel asks of you and write each test down before you run it.
+- [Cold outreach that follows CAN-SPAM](https://worldenterprise.org/insights/cold-outreach-that-follows-can-spam.md): What the U.S. CAN-SPAM Act and the FTC compliance guide say about commercial email, quoted from the sources, with questions to bring to counsel.
+- [Customer references and case studies without breaking FTC rules](https://worldenterprise.org/insights/customer-references-and-case-studies-without-breaking-ftc-rules.md): What the FTC Endorsement Guides say about customer quotes, case studies and connections to customers, quoted from the rules, with questions to take to counsel.
+- [Founder-led sales calls: a structure](https://worldenterprise.org/insights/founder-led-sales-calls-a-structure.md): A six-part structure for a first sales call run by a technical founder, a note template, and what the U.S. wiretap statute says about recording.
+- [Landing page tests you can read](https://worldenterprise.org/insights/landing-page-tests-you-can-read.md): How a technical founder can plan and read a two-version landing page test using the NIST statistics handbook, with invented numbers and no benchmarks.
+- [Marketplaces and partner channels: when a listing helps](https://worldenterprise.org/insights/marketplaces-and-partner-channels-when-a-listing-helps.md): How a technical or remote founder can read marketplace documentation to judge whether a listing helps, with each platform's rules attributed, none ranked.
+- [Pricing a first SaaS: value, packaging and the questions to ask](https://worldenterprise.org/insights/pricing-a-first-saas-value-packaging-and-the-questions-to-ask.md): How to find where value sits in a first SaaS, package it into plans, and which questions to put to customers, billing platforms and advisors.
+- [Trials, demos and self-serve: how a customer first meets the product](https://worldenterprise.org/insights/trials-demos-and-self-serve-how-a-customer-first-meets-the-product.md): The mechanics of demos, pilots, trials and self-serve, what each asks you to build, and what a U.S. statute says about recurring online charges.
+- [Writing a landing page that says what the product does](https://worldenterprise.org/insights/writing-a-landing-page-that-says-what-the-product-does.md): A section-by-section plan for a first landing page in plain language, with accessibility basics from W3C and Digital.gov and a check you can run without code.
+- [Choosing a startup program that fits: a decision guide](https://worldenterprise.org/insights/choosing-a-startup-program-that-fits-a-decision-guide/): Batch programs, incubators and community programs differ in length, terms and fit. What research reports, and ten questions to ask before applying.
+- [Using SBA resource partners: SBDC, SCORE, WBC and VBOC](https://worldenterprise.org/insights/using-sba-resource-partners-sbdc-score-wbc-and-vboc/): Federal business counseling centers, volunteer advisers, women's centers and veteran centers. What each does, who it serves, and how to find one.
+- [Acquiring a small software product instead of building one: what to check](https://worldenterprise.org/insights/acquiring-a-small-software-product-instead-of-building-one.md): A checklist of what to verify before buying a small software product: the ownership chain, accounts and data, customer contracts, tax reporting and filings.
+- [Acquisitions, acqui-hires and wind-downs: the exits to recognize](https://worldenterprise.org/insights/acquisitions-acqui-hires-and-wind-downs-the-exits-to-recognize.md): How selling a company, selling its assets, an acqui-hire and a wind-down differ, and the votes, filings and records each can involve, for first-time founders.
+- [Customers as capital: pilots, prepayment and design partners](https://worldenterprise.org/insights/customers-as-capital-pilots-prepayment-and-design-partners.md): How pilots, prepayment and design partners can fund a first product, and the terms worth writing down before any of them starts.
+- [From client work to a product: productizing a service business](https://worldenterprise.org/insights/from-client-work-to-a-product-productizing-a-service-business.md): How a service business can turn repeated client work into a product: what to check about ownership, client data and pricing before the first version ships.
+- [From side project to company: the decision points](https://worldenterprise.org/insights/from-side-project-to-company-the-decision-points.md): When a side project starts to need a legal home, a bank account and written agreements, and the questions each moment raises for solo and student founders.
+- [Joining as a founding team member: what to ask before you commit](https://worldenterprise.org/insights/joining-as-a-founding-team-member-what-to-ask-before-you-commit/): Questions to ask before joining an early company: role, equity, pay, work authorization and exit terms, for people changing careers or countries.
+- [Matching a funding route to a stage: a decision guide](https://worldenterprise.org/insights/matching-a-funding-route-to-a-stage-a-decision-guide/): A decision guide for early founders: the main routes to capital, what each asks of you, and the questions that connect a route to what you can show today.
+- [Paying a first team before funding: the options and what each risks](https://worldenterprise.org/insights/paying-a-first-team-before-funding-the-options-and-what-each-risks/): Ways early founders pay first helpers without outside funding: fixed fees, wages, deferred pay and shares, what each risks and what to put in writing.
+- [Spinning a product out of an employer: what to settle first](https://worldenterprise.org/insights/spinning-a-product-out-of-an-employer-what-to-settle-first.md): Questions to settle before a product built at an employer becomes your company: who owns the work, what your agreement says, and which laws differ by place.
+- [Three ways to start: an idea, a skill, a problem you have lived](https://worldenterprise.org/insights/three-ways-to-start-an-idea-a-skill-a-lived-problem.md): Founders begin from an idea, a skill or a problem they have lived. This article sets the three starting points side by side and names what each skips.
+- [API-first products and developer tools](https://worldenterprise.org/insights/api-first-products-and-developer-tools.md): What it means to build a product around its interface, what developers expect from an API, and the early choices on errors, versions and documentation.
+- [B2B SaaS: how the model works and what it asks of a first company](https://worldenterprise.org/insights/b2b-saas-how-the-model-works-and-what-it-asks-of-a-first-company.md): What business-to-business software as a service is, how it earns money, and the reliability, security, contract and support work it asks of a first company.
+- [Marketplaces: the two-sided start-up problem](https://worldenterprise.org/insights/marketplaces-the-two-sided-start-up-problem.md): How a two-sided marketplace works, why the first buyers and sellers are hard to win together, and the payments, trust and legal questions the model adds.
+- [Open-core and open-source businesses](https://worldenterprise.org/insights/open-core-and-open-source-businesses.md): How companies build a business on open-source software, what open core means, what licenses allow, and the questions a technical founder should answer first.
+- [Platforms and ecosystems: when a product becomes a platform](https://worldenterprise.org/insights/platforms-and-ecosystems-when-a-product-becomes-a-platform.md): How a software product turns into a platform that others build on, what that asks of your interfaces, permissions and partner support, and why it comes late.
+- [Product-led and sales-led growth: choosing between them](https://worldenterprise.org/insights/product-led-and-sales-led-growth-choosing-between-them.md): What product-led and sales-led growth mean, what each asks of a small team and its product, and a set of questions for choosing a motion without benchmarks.
+- [Usage-based, seat-based and hybrid pricing models](https://worldenterprise.org/insights/usage-based-seat-based-and-hybrid-pricing-models/): How seat-based, usage-based and hybrid pricing work, what each one asks of your product and billing, and the questions that help you choose a unit of value.
+- [Vertical SaaS: depth over breadth](https://worldenterprise.org/insights/vertical-saas-depth-over-breadth.md): What vertical SaaS is, how building for one industry changes the product, the sale and the rules you work under, and the trade-offs to weigh before you narrow.
+- [Climate-tech software: considerations before you build](https://worldenterprise.org/insights/climate-tech-software-considerations-before-you-build.md): Questions to settle before you build software for emissions data and climate reporting, from US federal, California and European Commission pages.
+- [Edtech SaaS: considerations before you build](https://worldenterprise.org/insights/edtech-saas-considerations-before-you-build.md): Questions to settle before you build education software in the United States: student records, children under 13, school official status and web accessibility.
+- [Fintech SaaS: considerations before you build](https://worldenterprise.org/insights/fintech-saas-considerations-before-you-build.md): Questions to settle before you build software that moves money or holds financial data in the United States, from public agency pages. Not legal advice.
+- [Government software: considerations for selling to the public sector](https://worldenterprise.org/insights/government-software-considerations-for-selling-to-the-public-sector.md): Questions to settle before you build software for US government buyers: registration, commercial acquisition, FedRAMP, Section 508 and the ADA.
+- [Healthtech SaaS: considerations before you build](https://worldenterprise.org/insights/healthtech-saas-considerations-before-you-build.md): Questions to settle before you build health software in the United States: business associates, the Security Rule, breach notice and FDA device software.
+- [HR and recruiting software: considerations before you build](https://worldenterprise.org/insights/hr-and-recruiting-software-considerations-before-you-build.md): Questions to settle before you build hiring software: automated tool audits, selection-rate rules, background checks and the EU AI Act, from public texts.
+- [Legal software: considerations before you build](https://worldenterprise.org/insights/legal-software-considerations-before-you-build.md): Questions to settle before you build legal software: client confidentiality, supervision, privilege, e-signatures and the unauthorized practice of law.
+- [Security software: considerations before you build](https://worldenterprise.org/insights/security-software-considerations-before-you-build.md): Questions to settle before you build security software: the frameworks buyers use, secure development, SOC 2 reports and the EU Cyber Resilience Act.
+- [Coworking and community: what the research shows about staying power](https://worldenterprise.org/insights/coworking-and-community-what-the-research-shows-about-staying-power/): Does working among other founders help a company last? Two published studies, what they measured, and how to use a shared space or a founder community well.
+- [Shutdown data and what survivors do differently](https://worldenterprise.org/insights/shutdown-data-and-what-survivors-do-differently.md): Federal closure data for new businesses, how the first-year drop compares across opening years, and what the survivors measurably do differently.
+- [The longevity paradox: sprint weekly, endure for a decade](https://worldenterprise.org/insights/the-longevity-paradox-sprint-weekly-endure-for-a-decade.md): Early work runs on weekly sprints, yet public survival data runs on decades. What federal survival curves say about pacing a company for the long haul.
+- [A weekly operating rhythm for a founder](https://worldenterprise.org/insights/a-weekly-operating-rhythm-for-a-founder.md): How a founder can set a repeating week with a plan, protected work blocks, an admin block and a review, borrowing the idea of fixed-length cycles from Scrum.
+- [Books and basic accounting for a software startup](https://worldenterprise.org/insights/books-and-basic-accounting-for-a-software-startup.md): What keeping books means for a small software company, what the IRS says about records, separate accounts and accounting methods, and what to ask an accountant.
+- [Burnout: recognizing it and what to change](https://worldenterprise.org/insights/burnout-recognizing-it-and-what-to-change.md): What a US occupational-health institute says burnout is and is not, the six work-design areas a UK regulator ties to stress, and when to talk to a professional.
+- [Choosing and managing a small company's software stack](https://worldenterprise.org/insights/choosing-and-managing-a-small-companys-software-stack.md): Criteria for choosing a small company's tools and a light routine to keep them in order, using a US consumer-protection agency's data principles.
+- [Insurance for a software startup: what exists and what to ask](https://worldenterprise.org/insights/insurance-for-a-software-startup-what-exists-and-what-to-ask.md): The kinds of business insurance a US small-business agency lists, what regulators say on workers' compensation and cyber risk, and questions for an agent.
+- [Meetings, async work and decision records for a small team](https://worldenterprise.org/insights/meetings-async-work-and-decision-records-for-a-small-team.md): How a small team can decide which conversations need a meeting, what to write instead, and how to keep a decision record, using the Scrum Guide and GOV.UK.
+- [The tax calendar a US software startup should know exists](https://worldenterprise.org/insights/the-tax-calendar-a-us-software-startup-should-know-exists.md): What the IRS tax calendar lists for a small company, how its due dates are worded, and the questions to bring to a tax professional. General information only.
+- [Working through a disagreement with a co-founder](https://worldenterprise.org/insights/working-through-a-disagreement-with-a-co-founder.md): A general process for a co-founder disagreement, what mediation is according to a US agency and a federal court, and whom to ask for help.
+- [Accessibility at launch](https://worldenterprise.org/research/accessibility-as-a-launch-requirement.md): What WCAG 2.2, Section 508 and the DOJ web rule for state and local government say, and why late fixes cost more than early ones.
+- [SaaS metrics definitions](https://worldenterprise.org/research/early-stage-saas-metrics-definitions.md): How to define and report MRR, ARR, churn, net revenue retention, CAC and customer lifetime value consistently. Formulas only, no benchmarks.
+- [Security baseline for year one](https://worldenterprise.org/research/saas-security-baseline-year-one.md): A reading guide to three public documents, and a sequencing analysis for the first twelve months of a software product.
+- [Team, agency or freelancers](https://worldenterprise.org/research/dedicated-team-agency-or-freelancers.md): A decision framework for choosing how to staff product work, with criteria and trade-offs. This brief is analysis, not a statistical study.
