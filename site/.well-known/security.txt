@@ -1,4 +1,4 @@
 Contact: mailto:security@worldenterprise.org
-Expires: 2027-12-24T20:44:02.441Z
+Expires: 2027-12-24T21:45:47.832Z
 Preferred-Languages: en
 Canonical: https://worldenterprise.org/.well-known/security.txt
